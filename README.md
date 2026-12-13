@@ -2,6 +2,8 @@
 
 A Retrieval-Augmented Generation (RAG) chatbot built with **Python, Pandas, Sentence Transformers, FAISS / ChromaDB, Open-Weight LLMs (Groq, Ollama, Hugging Face), and Streamlit**. The chatbot answers user questions **strictly from the supplied dataset** and refuses out-of-dataset questions without hallucinating.
 
+***This is the deployed link for my website - https://prakashsr0007-rag-chatbot-app-jumyjw.streamlit.app/***
+
 ## Architecture
 
 ```
