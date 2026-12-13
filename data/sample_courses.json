@@ -1,0 +1,137 @@
+[
+  {
+    "course_code": "CS-101",
+    "title": "Introduction to Computer Science",
+    "credits": 4,
+    "instructor": "Dr. Elena Vance",
+    "schedule": "Mon/Wed/Fri 10:00 AM - 11:15 AM",
+    "prerequisites": "None",
+    "description": "Covers Python programming fundamentals, algorithmic thinking, data structures such as lists and dictionaries, recursion, and basic complexity analysis."
+  },
+  {
+    "course_code": "CS-201",
+    "title": "Data Structures and Algorithms",
+    "credits": 4,
+    "instructor": "Dr. Leo Park",
+    "schedule": "Mon/Wed/Fri 11:30 AM - 12:45 PM",
+    "prerequisites": "CS-101 (grade C- or higher)",
+    "description": "Stacks, queues, linked lists, trees, heaps, hash tables, graph traversal (BFS/DFS), shortest paths, and dynamic programming."
+  },
+  {
+    "course_code": "CS-310",
+    "title": "Database Management Systems",
+    "credits": 3,
+    "instructor": "Prof. Marcus Thorne",
+    "schedule": "Tue/Thu 1:00 PM - 2:15 PM",
+    "prerequisites": "CS-201 Data Structures (grade C- or higher)",
+    "description": "Relational data modeling, SQL queries, normalization, indexing with B+ trees, transaction management, ACID properties, and NoSQL storage."
+  },
+  {
+    "course_code": "CS-350",
+    "title": "Operating Systems",
+    "credits": 4,
+    "instructor": "Dr. Alan Mercer",
+    "schedule": "Mon/Wed 1:00 PM - 2:40 PM",
+    "prerequisites": "CS-201 and CS-220 Computer Architecture",
+    "description": "Process scheduling, concurrency, mutexes and semaphores, deadlocks, virtual memory paging, file systems, and Linux kernel programming in C."
+  },
+  {
+    "course_code": "CS-410",
+    "title": "Software Engineering and Cloud Architecture",
+    "credits": 3,
+    "instructor": "Prof. Clara Diaz",
+    "schedule": "Tue/Thu 10:00 AM - 11:15 AM",
+    "prerequisites": "CS-310",
+    "description": "Agile software lifecycle, automated testing, CI/CD pipelines, Docker containers, REST APIs, and distributed microservices deployment."
+  },
+  {
+    "course_code": "AI-420",
+    "title": "Natural Language Processing and RAG Systems",
+    "credits": 3,
+    "instructor": "Dr. Priya Nair",
+    "schedule": "Tue/Thu 3:30 PM - 4:45 PM",
+    "prerequisites": "CS-201 and STAT-210",
+    "description": "Transformer architectures, dense text embeddings, semantic vector search using FAISS and ChromaDB, prompt engineering, and grounded Retrieval-Augmented Generation."
+  },
+  {
+    "course_code": "AI-430",
+    "title": "Deep Learning and Computer Vision",
+    "credits": 3,
+    "instructor": "Dr. Wei Chen",
+    "schedule": "Mon/Wed 3:30 PM - 4:45 PM",
+    "prerequisites": "MATH-204 and CS-201",
+    "description": "Convolutional neural networks, residual architectures, object detection, image segmentation, attention mechanisms, and PyTorch model training."
+  },
+  {
+    "course_code": "STAT-210",
+    "title": "Probability and Statistical Inference",
+    "credits": 3,
+    "instructor": "Dr. Maya Lin",
+    "schedule": "Tue/Thu 9:30 AM - 10:45 AM",
+    "prerequisites": "MATH-102 Calculus II",
+    "description": "Random variables, Bayes theorem, expectation, central limit theorem, hypothesis testing, confidence intervals, and linear regression."
+  },
+  {
+    "course_code": "MATH-204",
+    "title": "Linear Algebra for Data Science",
+    "credits": 3,
+    "instructor": "Dr. Samuel Ortiz",
+    "schedule": "Mon/Wed 2:00 PM - 3:15 PM",
+    "prerequisites": "MATH-102 Calculus II",
+    "description": "Vector spaces, matrix decompositions (SVD, eigendecomposition), orthogonality, projections, and applications to machine learning embeddings."
+  },
+  {
+    "course_code": "BUS-215",
+    "title": "Principles of Product Management",
+    "credits": 3,
+    "instructor": "Prof. Hannah Kim",
+    "schedule": "Fri 1:00 PM - 3:45 PM",
+    "prerequisites": "BUS-101",
+    "description": "User discovery, product roadmapping, KPI definition, agile prioritization, A/B testing, and go-to-market strategy for technology products."
+  },
+  {
+    "course_code": "ECON-105",
+    "title": "Microeconomics and Market Design",
+    "credits": 3,
+    "instructor": "Dr. Richard Brooks",
+    "schedule": "Mon/Wed/Fri 9:00 AM - 9:50 AM",
+    "prerequisites": "None",
+    "description": "Supply and demand, consumer choice, elasticity, market structures, game theory, and auctions in digital platforms."
+  },
+  {
+    "course_code": "BIO-112",
+    "title": "Cell Biology and Genetics",
+    "credits": 4,
+    "instructor": "Dr. Sofia Alvarez",
+    "schedule": "Tue/Thu 11:00 AM - 12:15 PM (Lab Fri 2:00 PM)",
+    "prerequisites": "High school biology and chemistry",
+    "description": "Cellular organelles, DNA replication, transcription, translation, Mendelian inheritance, and CRISPR gene-editing principles."
+  },
+  {
+    "course_code": "PSY-101",
+    "title": "Introduction to Cognitive Psychology",
+    "credits": 3,
+    "instructor": "Dr. Owen Grant",
+    "schedule": "Tue/Thu 2:00 PM - 3:15 PM",
+    "prerequisites": "None",
+    "description": "Perception, attention, working memory, language comprehension, decision-making biases, and neural foundations of human cognition."
+  },
+  {
+    "course_code": "SEC-340",
+    "title": "Cybersecurity and Network Defense",
+    "credits": 3,
+    "instructor": "Prof. Nadia Patel",
+    "schedule": "Mon/Wed 4:00 PM - 5:15 PM",
+    "prerequisites": "CS-201",
+    "description": "Applied cryptography, TLS, authentication protocols, web application vulnerabilities (OWASP Top 10), intrusion detection, and incident response."
+  },
+  {
+    "course_code": "ENG-202",
+    "title": "Technical Writing and Communication",
+    "credits": 3,
+    "instructor": "Prof. Lydia Bennett",
+    "schedule": "Fri 10:00 AM - 12:45 PM",
+    "prerequisites": "ENG-101 College Writing",
+    "description": "Structuring technical specifications, API documentation, research reports, executive summaries, and persuasive oral presentations."
+  }
+]
